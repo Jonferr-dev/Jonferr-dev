@@ -163,9 +163,7 @@ Pipeline ETL de dados de CEPs brasileiros, com armazenamento estruturado em CSV 
 
 ## 🌍 Idiomas
 
-- **Português:** Nativo
 - **Inglês:** Intermediário
-- **Espanhol:** Básico
 
 ---
 
